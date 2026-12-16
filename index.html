@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eddy — brand package</title>
+<meta name="description" content="eddy brand package: mark, wordmark, lockups, colour, type, clear space and rules. Download SVG and PNG.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0A0A0B; --panel:#111114; --bone:#F4F1E9; --lime:#C9FF3D;
+  --line:rgba(244,241,233,.13); --line2:rgba(244,241,233,.28);
+  --dim:rgba(244,241,233,.56); --dim2:rgba(244,241,233,.34);
+  --sans:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(18px,4vw,56px); --maxw:1400px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--sans);font-size:15px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;font-variation-settings:'opsz' 14,'wght' 400}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.mono{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim2)}
+.row{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+h1{font-variation-settings:'opsz' 96,'wght' 640;font-size:clamp(34px,5.2vw,74px);line-height:.9;letter-spacing:-.04em}
+h2{font-variation-settings:'opsz' 96,'wght' 560;font-size:clamp(22px,2.6vw,34px);line-height:.98;letter-spacing:-.03em}
+h3{font-variation-settings:'opsz' 40,'wght' 500;font-size:15px;letter-spacing:-.01em}
+.sec{border-top:1px solid var(--line);padding:clamp(30px,5vw,64px) 0}
+.head{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(16px,3vw,48px);align-items:start;
+  margin-bottom:clamp(22px,3.4vw,40px)}
+.head p{color:var(--dim);font-size:clamp(13px,1vw,15px);max-width:52ch;padding-top:4px}
+@media(max-width:820px){.head{grid-template-columns:1fr;gap:10px}}
+.hero{padding:clamp(22px,4vw,44px) 0 clamp(26px,4vw,50px)}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,56px)}
+.hero-top .who{display:flex;flex-direction:column;gap:6px}
+.hero-mark{width:clamp(74px,9vw,120px);margin-bottom:clamp(18px,3vw,30px)}
+.hero-mark img{width:100%}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+.tile{border:1px solid var(--line);border-radius:3px;overflow:hidden;display:flex;flex-direction:column}
+.tile .art{display:flex;align-items:center;justify-content:center;padding:clamp(22px,4vw,52px);min-height:clamp(120px,17vw,210px)}
+.tile .art img{width:100%;max-width:clamp(120px,18vw,260px)}
+.tile .art.wide img{max-width:min(100%,620px)}
+.tile .cap{display:flex;justify-content:space-between;gap:12px;padding:9px 12px;border-top:1px solid var(--line)}
+.tile .cap span{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim2)}
+.tile .cap a{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);
+  border-bottom:1px solid transparent;transition:color .3s var(--ease),border-color .3s var(--ease)}
+.tile .cap a:hover{color:var(--lime);border-bottom-color:var(--lime)}
+.on-ink{background:var(--ink)}
+.on-bone{background:var(--bone)}
+.on-bone .cap{border-top-color:rgba(10,10,11,.12)}
+.on-bone .cap span,.on-bone .cap a{color:rgba(10,10,11,.5)}
+.on-bone .cap a:hover{color:#0A0A0B;border-bottom-color:#0A0A0B}
+@media(max-width:700px){.tiles{grid-template-columns:1fr}}
+
+/* rules / clear space */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+@media(max-width:820px){.grid3{grid-template-columns:1fr}}
+.box{border:1px solid var(--line);border-radius:3px;padding:clamp(16px,2.4vw,26px);background:var(--panel)}
+.box h3{margin-bottom:6px}
+.box p{color:var(--dim);font-size:13px}
+.spec{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:10px;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--dim2);padding:6px 0;border-bottom:1px solid var(--line)}
+.spec b{color:var(--bone);font-weight:400}
+.cs{position:relative;display:inline-block;padding:clamp(18px,3vw,34px)}
+.cs::before{content:"";position:absolute;inset:0;border:1px dashed rgba(201,255,61,.55)}
+.cs img{display:block;height:clamp(46px,7vw,84px);width:auto}
+.cs .lbl{position:absolute;right:0;top:-16px;font-family:var(--mono);font-size:9px;
+  letter-spacing:.14em;color:rgba(201,255,61,.75);text-transform:uppercase}
+.mini{display:flex;align-items:flex-end;gap:clamp(12px,2vw,26px);flex-wrap:wrap}
+.mini figure{display:flex;flex-direction:column;align-items:center;gap:8px}
+.mini img{display:block}
+.mini figcaption{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim2)}
+.dont .box{position:relative}
+.dont .box::after{content:"✕";position:absolute;top:8px;right:12px;color:#FF4A1C;font-family:var(--mono);font-size:13px}
+.dont .demo{display:flex;align-items:center;justify-content:center;height:104px;margin-bottom:14px;overflow:hidden}
+.dont .demo img{height:62px;width:auto}
+.dont .demo.rot img{transform:rotate(18deg)}
+.dont .demo.squash img{transform:scaleX(1.9)}
+.dont .demo.shadow img{filter:drop-shadow(3px 4px 2px rgba(201,255,61,.9))}
+.dont .demo.tint img{filter:invert(46%) sepia(96%) saturate(2400%) hue-rotate(196deg) brightness(0.95)}
+.dont .demo.outline img{opacity:.2}
+.dont .demo.crop img{transform:scale(2.6) translate(-38%,22%)}
+.dont .demo.space img{height:34px}
+
+/* colour */
+.sw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,14px)}
+@media(max-width:760px){.sw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sw .chip{border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.sw .fill{height:clamp(78px,9vw,120px)}
+.sw .meta{padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+.sw .meta b{font-family:var(--mono);font-size:11px;letter-spacing:.1em;font-weight:400}
+.sw .meta span{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim2)}
+
+/* type */
+.type .spec-row{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);gap:clamp(12px,2vw,32px);
+  align-items:baseline;padding:clamp(14px,2vw,22px) 0;border-bottom:1px solid var(--line)}
+.type .big{font-variation-settings:'opsz' 96,'wght' 640;font-size:clamp(28px,4.4vw,58px);letter-spacing:-.04em;line-height:.92}
+.type .mono-lg{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+
+/* downloads */
+table{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{color:var(--dim2);font-weight:400;letter-spacing:.16em;text-transform:uppercase;font-size:9.5px}
+td a{color:var(--bone);border-bottom:1px solid var(--line2);transition:color .25s var(--ease),border-color .25s var(--ease)}
+td a:hover{color:var(--lime);border-bottom-color:var(--lime)}
+td.d{color:var(--dim2)}
+footer{border-top:1px solid var(--line);padding:clamp(22px,3vw,36px) 0 clamp(26px,4vw,44px)}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+@media print{body{background:#fff;color:#000}.sec{border-color:#ddd}}
+</style>
+</head>
+<body>
+<header class="hero row">
+  <div class="hero-top">
+    <div class="who">
+      <div class="mono">brand package · v1.0</div>
+      <div class="mono" style="color:var(--dim)">16 december 2026</div>
+    </div>
+    <div class="mono" style="text-align:right;line-height:1.9">
+      eddy · technology studio<br>
+      cairo · eldengaawy@gmail.com
+    </div>
+  </div>
+  <div class="hero-mark"><img src="svg/eddy-mark-bone.svg" alt="eddy mark"></div>
+  <h1>Brand package</h1>
+  <p style="margin-top:16px;max-width:54ch;color:rgba(244,241,233,.66);font-size:clamp(14px,1.1vw,16px)">
+    One mark, one wordmark, two lockups, three colours and one type system. Everything on this page is a file you can download and use.
+  </p>
+</header>
+
+<section class="sec row">
+  <div class="head">
+    <div><h2>01 · Lockups</h2></div>
+    <p>The lockup is the mark plus the wordmark. Use the horizontal one by default. The vertical one is for square spaces: stamps, avatars of large size, covers, print.</p>
+  </div>
+  <div class="tiles">
+    <div class="tile on-ink">
+      <div class="art wide"><img src="svg/eddy-lockup-h-bone.svg" alt="horizontal lockup on ink"></div>
+      <div class="cap"><span>horizontal · on ink</span><a href="svg/eddy-lockup-h-bone.svg" download>svg</a></div>
+    </div>
+    <div class="tile on-bone">
+      <div class="art wide"><img src="svg/eddy-lockup-h-ink.svg" alt="horizontal lockup on bone"></div>
+      <div class="cap"><span>horizontal · on bone</span><a href="svg/eddy-lockup-h-ink.svg" download>svg</a></div>
+    </div>
+    <div class="tile on-ink">
+      <div class="art"><img src="svg/eddy-lockup-v-bone.svg" alt="vertical lockup on ink"></div>
+      <div class="cap"><span>vertical · on ink</span><a href="svg/eddy-lockup-v-bone.svg" download>svg</a></div>
+    </div>
+    <div class="tile on-bone">
+      <div class="art"><img src="svg/eddy-lockup-v-ink.svg" alt="vertical lockup on bone"></div>
+      <div class="cap"><span>vertical · on bone</span><a href="svg/eddy-lockup-v-ink.svg" download>svg</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec row">
+  <div class="head">
+    <div><h2>02 · Mark</h2></div>
+    <p>Two crescents turning against each other. It is the whole idea of the name in one shape, so it never gets a second element added to it. Below 40px use the tile, not the bare mark.</p>
+  </div>
+  <div class="tiles">
+    <div class="tile on-ink">
+      <div class="art"><img src="svg/eddy-mark-bone.svg" alt="mark on ink"></div>
+      <div class="cap"><span>mark · on ink</span><a href="svg/eddy-mark-bone.svg" download>svg</a></div>
+    </div>
+    <div class="tile on-bone">
+      <div class="art"><img src="svg/eddy-mark-ink.svg" alt="mark on bone"></div>
+      <div class="cap"><span>mark · on bone</span><a href="svg/eddy-mark-ink.svg" download>svg</a></div>
+    </div>
+    <div class="tile on-ink">
+      <div class="art"><img src="svg/eddy-mark-lime.svg" alt="mark in lime"></div>
+      <div class="cap"><span>mark · lime accent</span><a href="svg/eddy-mark-lime.svg" download>svg</a></div>
+    </div>
+    <div class="tile on-bone">
+      <div class="art"><img src="svg/eddy-avatar-tile-ink.svg" alt="avatar tile"></div>
+      <div class="cap"><span>avatar tile</span><a href="svg/eddy-avatar-tile-ink.svg" download>svg</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec row">
+  <div class="head">
+    <div><h2>03 · Wordmark</h2></div>
+    <p>Lowercase, always. Never set the name in another typeface and call it the logo; if the lockup does not fit, use the mark on its own.</p>
+  </div>
+  <div class="tiles">
+    <div class="tile on-ink">
+      <div class="art wide"><img src="svg/eddy-wordmark-bone.svg" alt="wordmark on ink"></div>
+      <div class="cap"><span>wordmark · on ink</span><a href="svg/eddy-wordmark-bone.svg" download>svg</a></div>
+    </div>
+    <div class="tile on-bone">
+      <div class="art wide"><img src="svg/eddy-wordmark-ink.svg" alt="wordmark on bone"></div>
+      <div class="cap"><span>wordmark · on bone</span><a href="svg/eddy-wordmark-ink.svg" download>svg</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec row">
+  <div class="head">
+    <div><h2>04 · Clear space and size</h2></div>
+    <p>The clear space is measured from the mark's height, not from the page. It holds at every size: the bigger the logo, the bigger the space around it.</p>
+  </div>
+  <div class="grid3">
+    <div class="box">
+      <h3>Clear space</h3>
+      <p style="margin-bottom:22px">25% of the mark height on all four sides.</p>
+      <div class="cs" style="background:var(--ink);margin-top:18px">
+        <img src="svg/eddy-lockup-h-bone.svg" alt="lockup with clear space">
+        <span class="lbl">x = 0.25 × mark height</span>
+      </div>
+    </div>
+    <div class="box">
+      <h3>Minimum size</h3>
+      <p style="margin-bottom:18px">Below these sizes the shape closes up and reads as a blob.</p>
+      <div class="mini">
+        <figure><img src="svg/eddy-mark-bone.svg" style="height:24px;width:auto" alt=""><figcaption>mark 24</figcaption></figure>
+        <figure><img src="svg/eddy-avatar-tile-ink.svg" style="height:40px;width:auto" alt=""><figcaption>tile 40</figcaption></figure>
+        <figure><img src="svg/eddy-lockup-h-bone.svg" style="height:18px;width:auto" alt=""><figcaption>lockup 120</figcaption></figure>
+      </div>
+      <div style="margin-top:20px">
+        <div class="spec"><span>mark · screen</span><b>24 px</b></div>
+        <div class="spec"><span>mark · print</span><b>8 mm</b></div>
+        <div class="spec"><span>lockup · width</span><b>120 px</b></div>
+        <div class="spec"><span>tile / favicon</span><b>16–40 px</b></div>
+      </div>
+    </div>
+    <div class="box">
+      <h3>On colour</h3>
+      <p style="margin-bottom:18px">Bone on ink, ink on bone. Nothing else, except the lime mark on ink when the mark stands alone.</p>
+      <div style="display:flex;gap:10px">
+        <div style="flex:1;background:#0A0A0B;display:grid;place-items:center;height:88px;border:1px solid var(--line)">
+          <img src="svg/eddy-mark-bone.svg" style="height:34px;width:auto" alt="">
+        </div>
+        <div style="flex:1;background:#F4F1E9;display:grid;place-items:center;height:88px;border:1px solid var(--line)">
+          <img src="svg/eddy-mark-ink.svg" style="height:34px;width:auto" alt="">
+        </div>
+        <div style="flex:1;background:#0A0A0B;display:grid;place-items:center;height:88px;border:1px solid var(--line)">
+          <img src="svg/eddy-mark-lime.svg" style="height:34px;width:auto" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec row dont">
+  <div class="head">
+    <div><h2>05 · What not to do</h2></div>
+    <p>Six ways the logo gets ruined. Each one is a real thing that happens when a logo is handed to someone who has not read the rules.</p>
+  </div>
+  <div class="grid3">
+    <div class="box">
+      <div class="demo rot"><img src="svg/eddy-mark-bone.svg" alt=""></div>
+      <h3>Do not rotate</h3>
+      <p>The crescents sit level. A tilt reads as a mistake, not as movement.</p>
+    </div>
+    <div class="box">
+      <div class="demo squash"><img src="svg/eddy-mark-bone.svg" alt=""></div>
+      <h3>Do not stretch</h3>
+      <p>Scale the mark by its height only. Never scale one axis.</p>
+    </div>
+    <div class="box">
+      <div class="demo tint"><img src="svg/eddy-mark-bone.svg" alt=""></div>
+      <h3>Do not recolour</h3>
+      <p>Three colours exist. The mark is never blue, never a gradient, never a brand-adjacent guess.</p>
+    </div>
+    <div class="box">
+      <div class="demo shadow"><img src="svg/eddy-mark-bone.svg" alt=""></div>
+      <h3>Do not add effects</h3>
+      <p>No shadow, no glow, no bevel, no outline. The shape is already the effect.</p>
+    </div>
+    <div class="box">
+      <div class="demo crop"><img src="svg/eddy-mark-bone.svg" alt=""></div>
+      <h3>Do not crop</h3>
+      <p>The whole mark or nothing. No bleed off the edge of a card or a photo.</p>
+    </div>
+    <div class="box">
+      <div class="demo space"><img src="svg/eddy-lockup-h-bone.svg" alt=""></div>
+      <h3>Do not re-space</h3>
+      <p>The gap between mark and wordmark is part of the file. Do not set the name in type next to the mark.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec row">
+  <div class="head">
+    <div><h2>06 · Colour</h2></div>
+    <p>Three values, no tints. Ink carries the surface, bone carries the type, lime is the one thing that moves. One lime element per screen, never a lime background.</p>
+  </div>
+  <div class="sw">
+    <div class="chip"><div class="fill" style="background:#0A0A0B;box-shadow:inset 0 0 0 1px rgba(244,241,233,.16)"></div>
+      <div class="meta"><b>#0A0A0B</b><span>ink · surface</span></div></div>
+    <div class="chip"><div class="fill" style="background:#F4F1E9"></div>
+      <div class="meta"><b>#F4F1E9</b><span>bone · type and logo</span></div></div>
+    <div class="chip"><div class="fill" style="background:#C9FF3D"></div>
+      <div class="meta"><b>#C9FF3D</b><span>lime · accent</span></div></div>
+    <div class="chip"><div class="fill" style="background:#111114"></div>
+      <div class="meta"><b>#111114</b><span>panel · raised surface</span></div></div>
+  </div>
+  <div style="margin-top:18px;max-width:70ch">
+    <div class="spec"><span>ink · share of surface</span><b>80–100%</b></div>
+    <div class="spec"><span>bone · share of type</span><b>all body copy</b></div>
+    <div class="spec"><span>lime · share of surface</span><b>under 2%</b></div>
+    <div class="spec"><span>contrast · bone on ink</span><b>18.4 : 1</b></div>
+  </div>
+</section>
+
+<section class="sec row type">
+  <div class="head">
+    <div><h2>07 · Type</h2></div>
+    <p>Two families. Bricolage Grotesque does the talking, JetBrains Mono does the labelling. Both are free and both are on Google Fonts, so any developer can match this exactly.</p>
+  </div>
+  <div class="spec-row">
+    <div class="mono">display · bricolage grotesque</div>
+    <div>
+      <div class="big">Against the current.</div>
+      <div class="mono" style="margin-top:12px">opsz 96 · wght 640 · tracking −0.04em · line-height 0.9</div>
+    </div>
+  </div>
+  <div class="spec-row">
+    <div class="mono">body · bricolage grotesque</div>
+    <div>
+      <div style="max-width:52ch;color:rgba(244,241,233,.82);font-size:16px">eddy is a technology studio in Cairo. We design and build products, stores and the systems behind them, from the first line to the running server.</div>
+      <div class="mono" style="margin-top:12px">opsz 16 · wght 380 · line-height 1.6</div>
+    </div>
+  </div>
+  <div class="spec-row">
+    <div class="mono">label · jetbrains mono</div>
+    <div>
+      <div class="mono-lg">technology studio · cairo · 30.0444°N 31.2357°E</div>
+      <div class="mono" style="margin-top:12px">10–11px · uppercase · tracking 0.15em</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec row">
+  <div class="head">
+    <div><h2>08 · Files</h2></div>
+    <p>Every file below is the one used on the site. SVG first, PNG only when a system cannot take a vector.</p>
+  </div>
+  <table>
+    <thead><tr><th>file</th><th>format</th><th>size</th><th>use</th></tr></thead>
+    <tbody>
+      <tr><td><a href="svg/eddy-lockup-h-bone.svg" download>eddy-lockup-h-bone.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">horizontal lockup on ink</td></tr>
+      <tr><td><a href="svg/eddy-lockup-h-ink.svg" download>eddy-lockup-h-ink.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">horizontal lockup on bone</td></tr>
+      <tr><td><a href="svg/eddy-lockup-v-bone.svg" download>eddy-lockup-v-bone.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">vertical lockup on ink</td></tr>
+      <tr><td><a href="svg/eddy-lockup-v-ink.svg" download>eddy-lockup-v-ink.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">vertical lockup on bone</td></tr>
+      <tr><td><a href="svg/eddy-mark-bone.svg" download>eddy-mark-bone.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">mark on ink</td></tr>
+      <tr><td><a href="svg/eddy-mark-ink.svg" download>eddy-mark-ink.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">mark on bone</td></tr>
+      <tr><td><a href="svg/eddy-mark-lime.svg" download>eddy-mark-lime.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">mark accent</td></tr>
+      <tr><td><a href="svg/eddy-wordmark-bone.svg" download>eddy-wordmark-bone.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">wordmark on ink</td></tr>
+      <tr><td><a href="svg/eddy-wordmark-ink.svg" download>eddy-wordmark-ink.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">wordmark on bone</td></tr>
+      <tr><td><a href="svg/eddy-favicon.svg" download>eddy-favicon.svg</a></td><td>svg</td><td class="d">vector</td><td class="d">favicon / avatar tile</td></tr>
+      <tr><td><a href="png/eddy-mark-bone-1024.png" download>eddy-mark-bone-1024.png</a></td><td>png</td><td class="d">1024 × 1024</td><td class="d">mark on ink</td></tr>
+      <tr><td><a href="png/eddy-mark-bone-512.png" download>eddy-mark-bone-512.png</a></td><td>png</td><td class="d">512 × 512</td><td class="d">mark on ink</td></tr>
+      <tr><td><a href="png/eddy-mark-ink-1024.png" download>eddy-mark-ink-1024.png</a></td><td>png</td><td class="d">1024 × 1024</td><td class="d">mark on bone</td></tr>
+      <tr><td><a href="png/eddy-mark-ink-512.png" download>eddy-mark-ink-512.png</a></td><td>png</td><td class="d">512 × 512</td><td class="d">mark on bone</td></tr>
+      <tr><td><a href="png/eddy-mark-bone-40.png" download>eddy-mark-bone-40.png</a></td><td>png</td><td class="d">40 × 40</td><td class="d">mark, small</td></tr>
+      <tr><td><a href="png/eddy-avatar-40.png" download>eddy-avatar-40.png</a></td><td>png</td><td class="d">40 × 40</td><td class="d">avatar</td></tr>
+      <tr><td><a href="png/eddy-avatar-512.png" download>eddy-avatar-512.png</a></td><td>png</td><td class="d">512 × 512</td><td class="d">avatar, large</td></tr>
+      <tr><td><a href="png/eddy-favicon-180.png" download>eddy-favicon-180.png</a></td><td>png</td><td class="d">180 × 180</td><td class="d">apple touch icon</td></tr>
+      <tr><td><a href="png/eddy-lockup-h-bone-2400.png" download>eddy-lockup-h-bone-2400.png</a></td><td>png</td><td class="d">2400 wide</td><td class="d">lockup on ink</td></tr>
+      <tr><td><a href="png/eddy-lockup-h-ink-2400.png" download>eddy-lockup-h-ink-2400.png</a></td><td>png</td><td class="d">2400 wide</td><td class="d">lockup on bone</td></tr>
+      <tr><td><a href="png/eddy-lockup-v-bone-1600.png" download>eddy-lockup-v-bone-1600.png</a></td><td>png</td><td class="d">1600 wide</td><td class="d">vertical on ink</td></tr>
+      <tr><td><a href="png/eddy-wordmark-bone-1200.png" download>eddy-wordmark-bone-1200.png</a></td><td>png</td><td class="d">1200 wide</td><td class="d">wordmark on ink</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer class="row">
+  <div class="foot">
+    <div class="mono">eddy · technology studio · cairo</div>
+    <div class="mono"><a href="https://dengoo-assistant.github.io/eddy-site/" style="border-bottom:1px solid var(--line2)">the site</a> &nbsp;·&nbsp; <a href="mailto:eldengaawy@gmail.com" style="border-bottom:1px solid var(--line2)">eldengaawy@gmail.com</a></div>
+  </div>
+</footer>
+</body>
+</html>
